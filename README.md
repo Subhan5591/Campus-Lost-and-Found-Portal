@@ -157,4 +157,79 @@ Hibernate manages the database tables using the configured JPA settings.
 - Git
 - Maven
 
-### Step 1: Clone the
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Subhan5591/Campus-Lost-and-Found-Portal.git
+```
+
+### Step 2: Open the Project
+
+Open the cloned project in IntelliJ IDEA and allow Maven to download the required dependencies.
+
+### Step 3: Configure MySQL
+
+Create the database:
+
+```sql
+CREATE DATABASE campus_lost_found;
+```
+
+Configure your database credentials using environment variables.
+
+### Step 4: Run the Application
+
+Set the database password in the terminal:
+
+```powershell
+$env:DB_PASSWORD="YOUR_MYSQL_PASSWORD"
+```
+
+Start the application:
+
+```bash
+mvn spring-boot:run
+```
+
+### Step 5: Open in Browser
+
+Visit:
+
+http://localhost:8080/
+
+## 🧪 Testing
+
+The following functionalities have been tested during development:
+
+- Student login and logout
+- Lost item reporting
+- Found item reporting
+- Image uploading
+- Item searching
+- Status update to RESOLVED
+- Dashboard statistics
+
+## 🔮 Future Enhancements
+
+- Email notifications for matching items.
+- Improved item ownership verification.
+- Mobile application support.
+- Advanced search functionality.
+
+## 👨‍💻 Developer
+
+**Subhan Shaikh**
+
+B.Tech – Artificial Intelligence and Machine Learning
+
+MIT Vishwaprayag University
+
+## 🔗 GitHub Repository
+
+https://github.com/Subhan5591/Campus-Lost-and-Found-Portal
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star.
+
+**Campus Lost & Found Portal – Making lost and found easier on campus!**
